@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="it" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guida al Parlamento Europeo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      font-family: 'Source Sans 3', sans-serif;
+    }
+    
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    @keyframes slide-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .animate-slide-up {
+      animation: slide-up 0.5s ease-out forwards;
+    }
+    
+    .star-bg {
+      background-image: radial-gradient(circle at 20% 80%, rgba(255,215,0,0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(255,215,0,0.08) 0%, transparent 40%);
+    }
+    
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-4px);
+    }
+    
+    .tab-indicator {
+      transition: all 0.3s ease;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app" class="h-full w-full overflow-auto" style="background-color: #1a237e;"><!-- Header -->
+   <header class="relative overflow-hidden star-bg" style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #1a237e 100%);">
+    <div class="absolute inset-0 overflow-hidden">
+     <div class="absolute top-4 left-8 animate-float" style="animation-delay: 0s;">
+      <svg width="24" height="24" viewbox="0 0 24 24" fill="#FFD700"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" />
+      </svg>
+     </div>
+     <div class="absolute top-12 right-16 animate-float" style="animation-delay: 0.5s;">
+      <svg width="20" height="20" viewbox="0 0 24 24" fill="#FFD700"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" />
+      </svg>
+     </div>
+     <div class="absolute bottom-8 left-1/4 animate-float" style="animation-delay: 1s;">
+      <svg width="16" height="16" viewbox="0 0 24 24" fill="#FFD700"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" />
+      </svg>
+     </div>
+     <div class="absolute top-1/3 right-1/4 animate-float" style="animation-delay: 1.5s;">
+      <svg width="18" height="18" viewbox="0 0 24 24" fill="#FFD700"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" />
+      </svg>
+     </div>
+    </div>
+    <div class="relative z-10 px-6 py-8 text-center">
+     <div class="mx-auto mb-4 w-20 h-20 rounded-full flex items-center justify-center" style="background-color: #003399;">
+      <svg width="48" height="48" viewbox="0 0 48 48"><g fill="#FFD700">
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(0, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(30, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(60, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(90, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(120, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(150, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(180, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(210, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(240, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(270, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(300, 24, 24)" />
+        <polygon points="24,4 25.5,8.5 30,8.5 26.5,11 28,15.5 24,12.5 20,15.5 21.5,11 18,8.5 22.5,8.5" transform="rotate(330, 24, 24)" />
+       </g>
+      </svg>
+     </div>
+     <h1 id="main-title" class="font-display text-3xl md:text-4xl font-bold mb-2" style="color: #ffffff;">Il Parlamento Europeo</h1>
+     <p id="subtitle" class="text-lg opacity-90" style="color: #FFD700;">La voce dei cittadini europei</p>
+    </div>
+   </header><!-- Navigation Tabs -->
+   <nav class="sticky top-0 z-50 shadow-lg" style="background-color: #283593;">
+    <div class="flex overflow-x-auto hide-scrollbar"><button onclick="showSection('intro')" class="tab-btn flex-1 min-w-max px-4 py-3 text-sm font-medium transition-all" data-tab="intro" style="color: #ffffff;"> 🏛️ Introduzione </button> <button onclick="showSection('structure')" class="tab-btn flex-1 min-w-max px-4 py-3 text-sm font-medium transition-all" data-tab="structure" style="color: #ffffff;"> 🏗️ Struttura </button> <button onclick="showSection('groups')" class="tab-btn flex-1 min-w-max px-4 py-3 text-sm font-medium transition-all" data-tab="groups" style="color: #ffffff;"> 👥 Gruppi </button> <button onclick="showSection('powers')" class="tab-btn flex-1 min-w-max px-4 py-3 text-sm font-medium transition-all" data-tab="powers" style="color: #ffffff;"> ⚡ Poteri </button> <button onclick="showSection('quiz')" class="tab-btn flex-1 min-w-max px-4 py-3 text-sm font-medium transition-all" data-tab="quiz" style="color: #ffffff;"> 🎯 Quiz </button>
+    </div>
+    <div id="tab-indicator" class="h-1 tab-indicator" style="background-color: #FFD700; width: 20%; margin-left: 0;"></div>
+   </nav><!-- Content Sections -->
+   <main class="p-4 md:p-6 max-w-4xl mx-auto"><!-- Intro Section -->
+    <section id="section-intro" class="section-content animate-slide-up">
+     <div class="rounded-2xl p-6 mb-6 card-hover" style="background-color: #ffffff;">
+      <h2 class="font-display text-2xl font-bold mb-4" style="color: #1a237e;">Cos'è il Parlamento Europeo?</h2>
+      <div class="space-y-4" style="color: #37474f;">
+       <p class="leading-relaxed">Il <strong>Parlamento Europeo</strong> è l'unica istituzione dell'Unione Europea eletta direttamente dai cittadini. Rappresenta oltre <strong>450 milioni di persone</strong> provenienti da 27 Stati membri.</p>
+       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+        <div class="text-center p-4 rounded-xl" style="background-color: #e8eaf6;">
+         <div class="text-4xl mb-2">
+          🗳️
+         </div>
+         <div class="text-3xl font-bold" style="color: #1a237e;">
+          720
+         </div>
+         <div class="text-sm" style="color: #5c6bc0;">
+          Deputati eletti
+         </div>
+        </div>
+        <div class="text-center p-4 rounded-xl" style="background-color: #e8eaf6;">
+         <div class="text-4xl mb-2">
+          🌍
+         </div>
+         <div class="text-3xl font-bold" style="color: #1a237e;">
+          27
+         </div>
+         <div class="text-sm" style="color: #5c6bc0;">
+          Stati membri
+         </div>
+        </div>
+        <div class="text-center p-4 rounded-xl" style="background-color: #e8eaf6;">
+         <div class="text-4xl mb-2">
+          🗣️
+         </div>
+         <div class="text-3xl font-bold" style="color: #1a237e;">
+          24
+         </div>
+         <div class="text-sm" style="color: #5c6bc0;">
+          Lingue ufficiali
+         </div>
+        </div>
+       </div>
+       <div class="p-4 rounded-xl border-l-4" style="background-color: #fff8e1; border-color: #FFD700;">
+        <p class="font-medium" style="color: #f57f17;">📍 Le tre sedi del Parlamento:</p>
+        <ul class="mt-2 space-y-1 text-sm" style="color: #795548;">
+         <li>🇫🇷 <strong>Strasburgo</strong> - Sede ufficiale (sessioni plenarie)</li>
+         <li>🇧🇪 <strong>Bruxelles</strong> - Lavori delle commissioni</li>
+         <li>🇱🇺 <strong>Lussemburgo</strong> - Segretariato generale</li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </section><!-- Structure Section -->
+    <section id="section-structure" class="section-content hidden">
+     <div class="rounded-2xl p-6 mb-6 card-hover" style="background-color: #ffffff;">
+      <h2 class="font-display text-2xl font-bold mb-4" style="color: #1a237e;">🏗️ Come è organizzato</h2>
+      <div class="space-y-4"><!-- President -->
+       <div class="p-4 rounded-xl border-l-4 transition-all hover:shadow-lg" style="border-color: #FFD700; background-color: #fffde7;">
+        <div class="flex items-start gap-4"><span class="text-3xl">👑</span>
+         <div class="flex-1">
+          <h3 class="font-bold text-lg" style="color: #1a237e;">Il Presidente</h3>
+          <p class="text-sm mt-2" style="color: #795548;">Dirige i lavori del Parlamento, rappresenta l'istituzione e presiede il dibattito in plenaria.</p>
+         </div>
+        </div>
+       </div><!-- Vice Presidents & Questors -->
+       <div class="p-4 rounded-xl border-l-4 transition-all hover:shadow-lg" style="border-color: #81c784; background-color: #e8f5e9;">
+        <div class="flex items-start gap-4"><span class="text-3xl">📋</span>
+         <div class="flex-1">
+          <h3 class="font-bold text-lg" style="color: #1a237e;">Ufficio di Presidenza</h3>
+          <p class="text-sm mt-2" style="color: #558b2f;"><strong>14 Vicepresidenti</strong> - assistono il Presidente</p>
+          <p class="text-sm" style="color: #558b2f;"><strong>5 Questori</strong> - gestiscono i compiti amministrativi</p>
+         </div>
+        </div>
+       </div><!-- Commissions -->
+       <div class="p-4 rounded-xl border-l-4 transition-all hover:shadow-lg" style="border-color: #64b5f6; background-color: #e3f2fd;">
+        <div class="flex items-start gap-4"><span class="text-3xl">🔬</span>
+         <div class="flex-1">
+          <h3 class="font-bold text-lg" style="color: #1a237e;">Commissioni Parlamentari</h3>
+          <p class="text-sm mt-2" style="color: #1565c0;"><strong>20 commissioni permanenti</strong> specializzate per tematiche (economia, ambiente, difesa, etc.)</p>
+          <p class="text-sm" style="color: #1565c0;">Qui si svolge il lavoro legislativo vero e proprio, gli studi, le audizioni.</p>
+         </div>
+        </div>
+       </div><!-- Political Groups -->
+       <div class="p-4 rounded-xl border-l-4 transition-all hover:shadow-lg" style="border-color: #ba68c8; background-color: #f3e5f5;">
+        <div class="flex items-start gap-4"><span class="text-3xl">👥</span>
+         <div class="flex-1">
+          <h3 class="font-bold text-lg" style="color: #1a237e;">Gruppi Politici</h3>
+          <p class="text-sm mt-2" style="color: #6a1b9a;">I 720 deputati si organizzano in <strong>8 gruppi politici</strong> transnazionali (non per paese!).</p>
+          <p class="text-sm" style="color: #6a1b9a;">Coordinano la strategia legislativa e le posizioni comuni.</p>
+         </div>
+        </div>
+       </div><!-- Plenary Sessions -->
+       <div class="p-4 rounded-xl border-l-4 transition-all hover:shadow-lg" style="border-color: #ef5350; background-color: #ffebee;">
+        <div class="flex items-start gap-4"><span class="text-3xl">🗳️</span>
+         <div class="flex-1">
+          <h3 class="font-bold text-lg" style="color: #1a237e;">Sessioni Plenarie</h3>
+          <p class="text-sm mt-2" style="color: #c62828;">Si riunisce l'intero Parlamento (tutti i 720 deputati) a Strasburgo per i voti legislativi e i dibattiti.</p>
+          <p class="text-sm" style="color: #c62828;">4 sessioni plenarie al mese di 3 giorni ciascuna.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Groups Section -->
+    <section id="section-groups" class="section-content hidden">
+     <div class="rounded-2xl p-6 mb-6 card-hover" style="background-color: #ffffff;">
+      <h2 class="font-display text-2xl font-bold mb-4" style="color: #1a237e;">👥 Gruppi Politici</h2>
+      <p class="mb-6" style="color: #607d8b;">I deputati si organizzano in gruppi politici transnazionali, non per nazionalità.</p>
+      <div id="groups-container" class="space-y-3"><!-- Populated by JS -->
+      </div>
+     </div>
+    </section><!-- Powers Section -->
+    <section id="section-powers" class="section-content hidden">
+     <div class="rounded-2xl p-6 mb-6 card-hover" style="background-color: #ffffff;">
+      <h2 class="font-display text-2xl font-bold mb-4" style="color: #1a237e;">⚡ I Poteri del Parlamento</h2>
+      <div class="space-y-4">
+       <div class="power-card p-4 rounded-xl cursor-pointer transition-all hover:shadow-lg" onclick="togglePower('legislative')" style="background-color: #e3f2fd; border-left: 4px solid #1976d2;">
+        <div class="flex items-center justify-between">
+         <div class="flex items-center gap-3"><span class="text-3xl">📜</span>
+          <div>
+           <h3 class="font-bold" style="color: #1976d2;">Potere Legislativo</h3>
+           <p class="text-sm" style="color: #64b5f6;">Co-decisore con il Consiglio UE</p>
+          </div>
+         </div><span class="transform transition-transform" id="arrow-legislative">▼</span>
+        </div>
+        <div id="detail-legislative" class="mt-4 hidden animate-slide-up">
+         <ul class="space-y-2 text-sm" style="color: #37474f;">
+          <li>✅ Approva e modifica le proposte legislative della Commissione</li>
+          <li>✅ Procedura legislativa ordinaria (codecisione)</li>
+          <li>✅ Può richiedere nuove proposte legislative</li>
+          <li>✅ Approva accordi internazionali</li>
+         </ul>
+        </div>
+       </div>
+       <div class="power-card p-4 rounded-xl cursor-pointer transition-all hover:shadow-lg" onclick="togglePower('budget')" style="background-color: #e8f5e9; border-left: 4px solid #43a047;">
+        <div class="flex items-center justify-between">
+         <div class="flex items-center gap-3"><span class="text-3xl">💰</span>
+          <div>
+           <h3 class="font-bold" style="color: #43a047;">Potere di Bilancio</h3>
+           <p class="text-sm" style="color: #81c784;">Controlla le finanze dell'UE</p>
+          </div>
+         </div><span class="transform transition-transform" id="arrow-budget">▼</span>
+        </div>
+        <div id="detail-budget" class="mt-4 hidden animate-slide-up">
+         <ul class="space-y-2 text-sm" style="color: #37474f;">
+          <li>✅ Approva il bilancio annuale dell'UE (~170 miliardi €)</li>
+          <li>✅ Controlla come vengono spesi i fondi</li>
+          <li>✅ Concede il "discarico" alla Commissione</li>
+          <li>✅ Negozia il Quadro Finanziario Pluriennale</li>
+         </ul>
+        </div>
+       </div>
+       <div class="power-card p-4 rounded-xl cursor-pointer transition-all hover:shadow-lg" onclick="togglePower('control')" style="background-color: #fce4ec; border-left: 4px solid #e91e63;">
+        <div class="flex items-center justify-between">
+         <div class="flex items-center gap-3"><span class="text-3xl">🔍</span>
+          <div>
+           <h3 class="font-bold" style="color: #e91e63;">Potere di Controllo</h3>
+           <p class="text-sm" style="color: #f48fb1;">Supervisiona le istituzioni UE</p>
+          </div>
+         </div><span class="transform transition-transform" id="arrow-control">▼</span>
+        </div>
+        <div id="detail-control" class="mt-4 hidden animate-slide-up">
+         <ul class="space-y-2 text-sm" style="color: #37474f;">
+          <li>✅ Elegge il Presidente della Commissione</li>
+          <li>✅ Approva l'intera Commissione (voto di fiducia)</li>
+          <li>✅ Può sfiduciare la Commissione (mozione di censura)</li>
+          <li>✅ Interrogazioni scritte e orali</li>
+          <li>✅ Commissioni d'inchiesta</li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Quiz Section -->
+    <section id="section-quiz" class="section-content hidden">
+     <div class="rounded-2xl p-6 card-hover" style="background-color: #ffffff;">
+      <h2 class="font-display text-2xl font-bold mb-2" style="color: #1a237e;">🎯 Metti alla prova le tue conoscenze!</h2>
+      <div id="quiz-progress" class="mb-6">
+       <div class="flex justify-between text-sm mb-2" style="color: #607d8b;"><span>Domanda <span id="current-q">1</span>/5</span> <span>Punteggio: <span id="score">0</span></span>
+       </div>
+       <div class="h-2 rounded-full overflow-hidden" style="background-color: #e8eaf6;">
+        <div id="progress-fill" class="h-full" style="background-color: #FFD700; width: 20%; transition: width 0.5s ease-out;"></div>
+       </div>
+      </div>
+      <div id="quiz-container">
+      </div>
+      <div id="quiz-result" class="hidden text-center py-8">
+       <div class="text-6xl mb-4" id="result-emoji">
+        🏆
+       </div>
+       <h3 class="font-display text-2xl font-bold mb-2" style="color: #1a237e;" id="result-title">Ottimo lavoro!</h3>
+       <p class="mb-4" style="color: #607d8b;" id="result-text">Hai totalizzato X/5 punti</p><button onclick="resetQuiz()" class="px-6 py-3 rounded-xl font-semibold transition-all hover:shadow-lg" style="background-color: #1a237e; color: #ffffff;"> 🔄 Riprova </button>
+      </div>
+     </div>
+    </section>
+   </main><!-- Footer -->
+   <footer class="text-center py-6 px-4" style="background-color: #0d1442;">
+    <p class="text-sm" style="color: #9fa8da;">Creato con ❤️ per i cittadini europei</p>
+    <p class="text-xs mt-1" style="color: #7986cb;">Dati aggiornati alla X legislatura (2024-2029)</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      main_title: "Il Parlamento Europeo",
+      subtitle: "La voce dei cittadini europei"
+    };
+    
+    let config = { ...defaultConfig };
+    
+    const politicalGroups = [
+      { name: "PPE", fullName: "Partito Popolare Europeo", seats: 188, color: "#3399FF", ideology: "Centro-destra" },
+      { name: "S&D", fullName: "Socialisti e Democratici", seats: 136, color: "#FF0000", ideology: "Centro-sinistra" },
+      { name: "Renew", fullName: "Renew Europe", seats: 77, color: "#FFD700", ideology: "Liberale" },
+      { name: "Verdi/ALE", fullName: "Verdi/Alleanza Libera Europea", seats: 53, color: "#009900", ideology: "Ecologista" },
+      { name: "ECR", fullName: "Conservatori e Riformisti", seats: 78, color: "#0054A5", ideology: "Conservatore" },
+      { name: "ID", fullName: "Identità e Democrazia", seats: 58, color: "#2B3856", ideology: "Destra" },
+      { name: "GUE/NGL", fullName: "Sinistra Unitaria Europea", seats: 46, color: "#990000", ideology: "Sinistra" },
+      { name: "NI", fullName: "Non Iscritti", seats: 84, color: "#999999", ideology: "Vari" }
+    ];
+    
+    const quizQuestions = [
+      {
+        question: "Quanti deputati siedono nel Parlamento Europeo?",
+        options: ["500", "720", "650", "800"],
+        correct: 1
+      },
+      {
+        question: "In quale anno si sono tenute le prime elezioni dirette?",
+        options: ["1957", "1979", "1992", "2004"],
+        correct: 1
+      },
+      {
+        question: "Qual è la sede ufficiale del Parlamento?",
+        options: ["Bruxelles", "Lussemburgo", "Strasburgo", "Francoforte"],
+        correct: 2
+      },
+      {
+        question: "Chi elegge il Presidente della Commissione?",
+        options: ["I capi di Stato", "Il Parlamento", "Il Consiglio", "I cittadini"],
+        correct: 1
+      },
+      {
+        question: "Quante lingue ufficiali ci sono nell'UE?",
+        options: ["20", "22", "24", "27"],
+        correct: 2
+      }
+    ];
+    
+    let currentQuestion = 0;
+    let score = 0;
+    let answered = false;
+    
+    // Initialize
+    function init() {
+      renderGroups();
+      renderQuiz();
+      showSection('intro');
+    }
+    
+    function showSection(sectionId) {
+      document.querySelectorAll('.section-content').forEach(section => {
+        section.classList.add('hidden');
+      });
+      
+      const targetSection = document.getElementById(`section-${sectionId}`);
+      if (targetSection) {
+        targetSection.classList.remove('hidden');
+        targetSection.classList.add('animate-slide-up');
+      }
+      
+      const tabs = ['intro', 'structure', 'groups', 'powers', 'quiz'];
+      const index = tabs.indexOf(sectionId);
+      const indicator = document.getElementById('tab-indicator');
+      indicator.style.marginLeft = `${index * 20}%`;
+      
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.style.opacity = btn.dataset.tab === sectionId ? '1' : '0.7';
+        btn.style.backgroundColor = btn.dataset.tab === sectionId ? 'rgba(255,215,0,0.2)' : 'transparent';
+      });
+    }
+    
+    function renderGroups() {
+      const container = document.getElementById('groups-container');
+      const totalSeats = politicalGroups.reduce((sum, g) => sum + g.seats, 0);
+      
+      container.innerHTML = politicalGroups.map(group => `
+        <div class="p-4 rounded-xl transition-all hover:shadow-lg" 
+             style="background-color: ${group.color}15; border-left: 4px solid ${group.color};">
+          <div class="flex items-center justify-between">
+            <div>
+              <h4 class="font-bold" style="color: ${group.color};">${group.name}</h4>
+              <p class="text-xs" style="color: #607d8b;">${group.fullName}</p>
+              <p class="text-xs mt-1" style="color: #9e9e9e;">${group.ideology}</p>
+            </div>
+            <div class="text-right">
+              <div class="text-2xl font-bold" style="color: ${group.color};">${group.seats}</div>
+              <div class="text-xs" style="color: #607d8b;">${((group.seats / totalSeats) * 100).toFixed(1)}%</div>
+            </div>
+          </div>
+          <div class="mt-3 h-2 rounded-full overflow-hidden" style="background-color: #e0e0e0;">
+            <div class="h-full rounded-full" style="background-color: ${group.color}; width: ${(group.seats / 188) * 100}%; transition: width 0.5s ease-out;"></div>
+          </div>
+        </div>
+      `).join('');
+    }
+    
+    function togglePower(powerId) {
+      const detail = document.getElementById(`detail-${powerId}`);
+      const arrow = document.getElementById(`arrow-${powerId}`);
+      
+      if (detail.classList.contains('hidden')) {
+        detail.classList.remove('hidden');
+        arrow.style.transform = 'rotate(180deg)';
+      } else {
+        detail.classList.add('hidden');
+        arrow.style.transform = 'rotate(0deg)';
+      }
+    }
+    
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      const q = quizQuestions[currentQuestion];
+      
+      container.innerHTML = `
+        <div class="animate-slide-up">
+          <h3 class="text-lg font-bold mb-4" style="color: #1a237e;">${q.question}</h3>
+          <div class="space-y-3">
+            ${q.options.map((opt, i) => `
+              <button onclick="checkAnswer(${i})" 
+                      class="quiz-option w-full p-4 rounded-xl text-left font-medium border-2 transition-all"
+                      style="border-color: #e8eaf6; background-color: #ffffff; color: #37474f;"
+                      data-option="${i}">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      
+      document.getElementById('current-q').textContent = currentQuestion + 1;
+      document.getElementById('progress-fill').style.width = `${((currentQuestion + 1) / 5) * 100}%`;
+    }
+    
+    function checkAnswer(selected) {
+      if (answered) return;
+      answered = true;
+      
+      const q = quizQuestions[currentQuestion];
+      const buttons = document.querySelectorAll('.quiz-option');
+      
+      buttons.forEach((btn, i) => {
+        if (i === q.correct) {
+          btn.style.backgroundColor = '#c8e6c9';
+          btn.style.borderColor = '#43a047';
+          btn.style.color = '#2e7d32';
+        } else if (i === selected && i !== q.correct) {
+          btn.style.backgroundColor = '#ffcdd2';
+          btn.style.borderColor = '#e53935';
+          btn.style.color = '#c62828';
+        }
+        btn.disabled = true;
+      });
+      
+      if (selected === q.correct) {
+        score++;
+        document.getElementById('score').textContent = score;
+      }
+      
+      setTimeout(() => {
+        if (currentQuestion < quizQuestions.length - 1) {
+          currentQuestion++;
+          answered = false;
+          renderQuiz();
+        } else {
+          showQuizResult();
+        }
+      }, 1500);
+    }
+    
+    function showQuizResult() {
+      document.getElementById('quiz-container').classList.add('hidden');
+      const result = document.getElementById('quiz-result');
+      result.classList.remove('hidden');
+      
+      let emoji, title, text;
+      if (score === 5) {
+        emoji = '🏆';
+        title = 'Perfetto!';
+        text = 'Sei un esperto del Parlamento Europeo!';
+      } else if (score >= 3) {
+        emoji = '👏';
+        title = 'Ottimo lavoro!';
+        text = `Hai totalizzato ${score}/5 punti. Buona conoscenza!`;
+      } else {
+        emoji = '📚';
+        title = 'Continua a studiare!';
+        text = `Hai totalizzato ${score}/5 punti. Rileggi le sezioni!`;
+      }
+      
+      document.getElementById('result-emoji').textContent = emoji;
+      document.getElementById('result-title').textContent = title;
+      document.getElementById('result-text').textContent = text;
+    }
+    
+    function resetQuiz() {
+      currentQuestion = 0;
+      score = 0;
+      answered = false;
+      document.getElementById('score').textContent = '0';
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-container').classList.remove('hidden');
+      renderQuiz();
+    }
+    
+    async function onConfigChange(newConfig) {
+      config = { ...config, ...newConfig };
+      
+      const mainTitle = document.getElementById('main-title');
+      const subtitle = document.getElementById('subtitle');
+      
+      if (mainTitle) mainTitle.textContent = config.main_title || defaultConfig.main_title;
+      if (subtitle) subtitle.textContent = config.subtitle || defaultConfig.subtitle;
+    }
+    
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+    
+    function mapToEditPanelValues(cfg) {
+      return new Map([
+        ["main_title", cfg.main_title || defaultConfig.main_title],
+        ["subtitle", cfg.subtitle || defaultConfig.subtitle]
+      ]);
+    }
+    
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+    
+    init();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c4fd722a1aeed28',t:'MTc2OTU5NjQ5OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
